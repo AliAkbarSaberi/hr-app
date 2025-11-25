@@ -1,0 +1,23 @@
+{
+  "employees": [
+    {
+      "id": "1",
+      "name": "AliAkbar Saberi",
+      "position": "Developer",
+      "email": "aliakbar.saberi@example.com",
+      "salary": "500000",
+      "location": "Helsinki",
+      "department": "Engineering",
+      "skills": [
+        "JavaScript",
+        "React"
+      ]
+    },
+    {
+      "name": "zari",
+      "position": "insinööri",
+      "email": "zari123@gmail.com",
+      "id": "u6ikRJC"
+    }
+  ]
+}
